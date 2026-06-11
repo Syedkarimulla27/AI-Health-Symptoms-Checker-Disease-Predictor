@@ -1,0 +1,29 @@
+{
+  "admin": {
+    "id": "admin",
+    "username": "admin",
+    "email": "admin@healthapp.com",
+    "password": "scrypt:32768:8:1$UCktZCZAXMzicack$70d682522251f8711eb704f8ae28a8e7cb1f7d25547fddb8e3582276f2e41b136644579ced6e41fbd723de80acc63d782a23c4d52e2a33b2cef229283bbc59a9",
+    "role": "admin",
+    "created_at": "2026-06-11 14:21",
+    "predictions": [
+      {
+        "symptoms": [
+          "chills",
+          "acidity",
+          "cold_hands_and_feets"
+        ],
+        "predicted_disease": "Allergy",
+        "timestamp": "2026-06-11 14:21",
+        "precautions": [
+          "Identify and avoid your triggers",
+          "Keep windows closed during high pollen",
+          "Use air purifier at home",
+          "Carry antihistamines if prescribed"
+        ],
+        "doctor": "Allergist",
+        "severity": "Low"
+      }
+    ]
+  }
+}
